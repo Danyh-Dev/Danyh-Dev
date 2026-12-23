@@ -3,7 +3,7 @@
 <desc id="desc">Exploring data, building with AI, and learning as I go. A deep navy banner with a terminal typing animation.</desc>
 <defs>
   <clipPath id="typing"><rect x="60" y="21" width="144" height="34">
-    <animate attributeName="width" values="0;0;144;144;0" keyTimes="0;0.07;0.34;0.92;1" dur="7s" repeatCount="indefinite" calcMode="linear"/>
+    <animate attributeName="width" values="0;0;12;24;36;48;60;72;84;96;108;120;132;144;144;0" keyTimes="0;0.07;0.0925;0.115;0.1375;0.16;0.1825;0.205;0.2275;0.25;0.2725;0.295;0.3175;0.34;0.92;1" dur="7s" repeatCount="indefinite" calcMode="discrete"/>
   </rect></clipPath>
 </defs>
 <rect width="820" height="224" rx="5" fill="#020D22"/>
@@ -11,7 +11,7 @@
 <g fill="#b8a895" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="20">
   <text x="37" y="47">&gt;</text>
   <text x="60" y="47" textLength="144" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">hello, world</text>
-  <text x="204" y="47">_<animate attributeName="x" values="60;60;204;204;60" keyTimes="0;0.07;0.34;0.92;1" dur="7s" repeatCount="indefinite"/>
+  <text x="204" y="47">_<animate attributeName="x" values="60;60;72;84;96;108;120;132;144;156;168;180;192;204;204;60" keyTimes="0;0.07;0.0925;0.115;0.1375;0.16;0.1825;0.205;0.2275;0.25;0.2725;0.295;0.3175;0.34;0.92;1" dur="7s" repeatCount="indefinite" calcMode="discrete"/>
     <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.59;0.6;0.99;1" dur="1.2s" repeatCount="indefinite" calcMode="discrete"/>
   </text>
 </g>
