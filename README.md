@@ -2,7 +2,7 @@
 
 ## About me
 
-Exploring the intersection of AI, data, and software Development. Always learning, experimenting, and building.
+Exploring the intersection of AI, data, and software development. Always learning, experimenting, and building.
 
 ## Technical Skills
 
