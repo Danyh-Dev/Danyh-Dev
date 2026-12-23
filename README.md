@@ -1,16 +1,22 @@
-## Hi there 👋
+<img src="./assets/hello-world.svg" alt="Hello, world — I’m Danyh. Exploring data, building with AI, and learning as I go." width="100%">
 
-<!--
-**Danyh-Dev/Danyh-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
 
-Here are some ideas to get you started:
+Exploring the intersection of AI, data, and software engineering. Always learning, experimenting, and building.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+**Data & AI**  
+`Python` `SQL` `Machine Learning` `Data Analysis` `Apache Spark` `Power BI`
+
+**Software Development**  
+`JavaScript` `TypeScript` `Node.js` `Express.js` `Flutter` `Firebase`
+
+**Databases & Tools**  
+`SQL Server` `SQLite` `Prisma` `Git` `GitHub` `Docker`
+
+## Let’s connect
+
+[LinkedIn](https://www.linkedin.com/in/danyh-ghazi-32734033b/)
+
+☕ Thanks for stopping by.
